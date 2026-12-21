@@ -21,7 +21,7 @@
     "motion-v": "^2.14.1",
     "nuxt": "^4.7.1",
     "vue": "^3.5.47",
-    "vue-router": "^5.7.1",
+    "vue-router": "^5.7.5",
     "wanakana": "^5.3.1"
   },
   "devDependencies": {
