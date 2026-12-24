@@ -18,7 +18,7 @@
     "@pinia/nuxt": "^1.0.4",
     "@vueuse/core": "^15.1.0",
     "@vueuse/nuxt": "^15.1.0",
-    "motion-v": "^2.14.1",
+    "motion-v": "^2.15.0",
     "nuxt": "^4.7.1",
     "vue": "^3.5.48",
     "vue-router": "^5.7.6",
